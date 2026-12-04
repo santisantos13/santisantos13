@@ -27,6 +27,7 @@ Antes da área de tecnologia, trabalhei com logística e atendimento ao público
   <img src="https://img.shields.io/badge/-CSS3-1B1D3A?style=for-the-badge&logo=css3&logoColor=FFD000" alt="CSS3">
   <img src="https://img.shields.io/badge/-Python-1B1D3A?style=for-the-badge&logo=python&logoColor=FFD000" alt="Python">
   <img src="https://img.shields.io/badge/-SQLite-1B1D3A?style=for-the-badge&logo=sqlite&logoColor=FFD000" alt="SQLite">
+  <img src="https://img.shields.io/badge/-Supabase-1B1D3A?style=for-the-badge&logo=supabase&logoColor=FFD000" alt="Supabase">
   <img src="https://img.shields.io/badge/-Git-1B1D3A?style=for-the-badge&logo=git&logoColor=FFD000" alt="Git">
   <img src="https://img.shields.io/badge/-GitHub-1B1D3A?style=for-the-badge&logo=github&logoColor=FFD000" alt="GitHub">
 </p>
@@ -35,6 +36,7 @@ Antes da área de tecnologia, trabalhei com logística e atendimento ao público
 
 | Projeto | O que faz | Tecnologias | Links |
 |---|---|---|---|
+| ✂️ **Agendamento Online · Brahiers Barbearia** | Agendamento feito para uma barbearia real: o cliente reserva serviço, dia e horário livre; o barbeiro recebe aviso no Telegram e gerencia tudo num painel com login | HTML, CSS, JavaScript, Supabase | [💻 Código](https://github.com/santisantos13/sistema-agendamento) |
 | 🌭 **Gestão do Cachorro-Quente** | Controle financeiro de um negócio de cachorro-quente: ganhos, gastos, lucro e resumos por período, com exportação em CSV e backup em JSON | HTML, CSS, JavaScript | [💻 Código](https://github.com/santisantos13/cachorro-quente-web) · [🌐 Demo](https://santisantos13.github.io/cachorro-quente-web/) |
 | 📊 **Automação de Planilhas** | Lê planilhas financeiras com uma aba por mês, trata dados inconsistentes, consolida os meses e exporta um relatório em Excel | Python, pandas | [💻 Código](https://github.com/santisantos13/automacao-planilhas) |
 | 📝 **Lembrei!** | Gerenciador de tarefas estilo kanban com prioridade, prazo, busca e filtros, com dados salvos no navegador | HTML, CSS, JavaScript | [💻 Código](https://github.com/santisantos13/gerenciador-tarefas) · [🌐 Demo](https://santisantos13.github.io/gerenciador-tarefas/) |
@@ -42,6 +44,8 @@ Antes da área de tecnologia, trabalhei com logística e atendimento ao público
 
 ## 📚 Outros repositórios
 
+- [📅 Combinado!](https://github.com/santisantos13/combinado) *(em desenvolvimento)*: evolução do agendamento da Brahiers para várias barbearias numa só plataforma
+- [🚗 Agendamento Mirella's Detail's](https://github.com/santisantos13/agendamento-mirellas): o sistema de agendamento adaptado para um lava-jato, com preço por porte do veículo
 - [🗄️ CRUD com SQLite3](https://github.com/santisantos13/exercicios-python/blob/main/banco-de-dados/0_CRUD.py): gerenciamento de usuários com operações CRUD em SQLite
 - [🐍 exercicios-python](https://github.com/santisantos13/exercicios-python): prática diária de Python, organizada por tema
 - [🎮 NexPlay](https://github.com/santisantos13/sistema-cadastro): home, login e cadastro de uma loja fictícia, com HTML, CSS e um pouco de JavaScript
