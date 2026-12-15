@@ -1,22 +1,20 @@
-`● DISPONÍVEL PARA ESTÁGIO EM DESENVOLVIMENTO`
+<div align="center">
 
-# Olá, sou Santhiago.
+<img src="assets/banner.svg" alt="Santhiago Figueiredo, desenvolvedor em formação, disponível para estágio" width="100%" />
 
-**Desenvolvedor em formação, interessado em criar aplicações web que resolvem problemas reais.**
+<a href="https://santisantos13.github.io/portfolio/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-9AA6FF?style=for-the-badge&logoColor=12141C&labelColor=12141C" alt="Portfólio" /></a>
+<a href="https://www.linkedin.com/in/santsantos/"><img src="https://img.shields.io/badge/LinkedIn-9AA6FF?style=for-the-badge&logo=linkedin&logoColor=12141C&labelColor=12141C" alt="LinkedIn" /></a>
+<a href="mailto:santiagosantos2021@gmail.com"><img src="https://img.shields.io/badge/E--mail-9AA6FF?style=for-the-badge&logo=gmail&logoColor=12141C&labelColor=12141C" alt="E-mail" /></a>
+<a href="https://santisantos13.github.io/portfolio/historia.html"><img src="https://img.shields.io/badge/Minha%20hist%C3%B3ria-9AA6FF?style=for-the-badge&labelColor=12141C" alt="Minha história" /></a>
+
+</div>
+
+> [!NOTE]
+> 🟢 **Buscando estágio em desenvolvimento web ou de software** em Contagem, Betim, Belo Horizonte ou remoto.
 
 Estudante de Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento web e construção de produtos digitais.
 
-[Portfólio →](https://santisantos13.github.io/portfolio/) &nbsp;&nbsp; [LinkedIn →](https://www.linkedin.com/in/santsantos/) &nbsp;&nbsp; [E-mail →](mailto:santiagosantos2021@gmail.com) &nbsp;&nbsp; [Minha história →](https://santisantos13.github.io/portfolio/historia.html)
-
-| | |
-|---|---|
-| `LOCALIZAÇÃO` | Contagem, MG |
-| `BUSCANDO` | Estágio em desenvolvimento web ou de software — Contagem, Betim, Belo Horizonte ou remoto |
-| `FORMAÇÃO` | Análise e Desenvolvimento de Sistemas · Proz Educação · previsão 2028 |
-
 ---
-
-`PROJETOS`
 
 ## Projetos
 
@@ -52,11 +50,15 @@ Desenvolvido com bastante apoio de IA generativa. Minha parte foi definir o prod
 
 </details>
 
-`HTML` `CSS` `JavaScript` `Supabase` `PostgreSQL`
+![HTML](https://img.shields.io/badge/HTML-1E2233?style=flat-square&logo=html5&logoColor=9AA6FF) ![CSS](https://img.shields.io/badge/CSS-1E2233?style=flat-square&logo=css3&logoColor=9AA6FF) ![JavaScript](https://img.shields.io/badge/JavaScript-1E2233?style=flat-square&logo=javascript&logoColor=9AA6FF) ![Supabase](https://img.shields.io/badge/Supabase-1E2233?style=flat-square&logo=supabase&logoColor=9AA6FF) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E2233?style=flat-square&logo=postgresql&logoColor=9AA6FF)
 
-[Ver o Combinado! no ar →](https://combinado.dev.br)
+**[Ver o Combinado! no ar →](https://combinado.dev.br)**
 
----
+<br>
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 <img src="https://santisantos13.github.io/portfolio/assets/images/projetos/ligo-escolha.webp" alt="Tela inicial da LIGO!, onde a pessoa escolhe entre oferecer serviços ou contratar um serviço" width="100%" />
 
@@ -89,7 +91,8 @@ Próximos passos planejados (ainda não implementados): back-end com Node.js e E
 
 `HTML` `CSS` `JavaScript`
 
----
+</td>
+<td width="50%" valign="top">
 
 <img src="https://santisantos13.github.io/portfolio/assets/images/projetos/lembrei.webp" alt="Lembrei! com tarefas em post-its coloridos nas colunas A definir, Em andamento e Concluídas" width="100%" />
 
@@ -108,7 +111,10 @@ Gerenciador de tarefas estilo kanban, com cara de post-its. Criar, editar, mover
 
 `HTML` `CSS` `JavaScript` &nbsp;·&nbsp; [Demo →](https://santisantos13.github.io/gerenciador-tarefas/)
 
----
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 <img src="https://santisantos13.github.io/portfolio/assets/images/projetos/gestor-vendas.webp" alt="Gestão do Cachorro-Quente: resumo mensal com faturamento, gastos, lucro e gastos por categoria" width="100%" />
 
@@ -127,7 +133,8 @@ Valores guardados em centavos (inteiros) para evitar erros de ponto flutuante. O
 
 `HTML` `CSS` `JavaScript` &nbsp;·&nbsp; [Demo →](https://santisantos13.github.io/cachorro-quente-web/)
 
----
+</td>
+<td width="50%" valign="top">
 
 `05` &nbsp; 🟣 Trabalho acadêmico em grupo
 
@@ -146,6 +153,10 @@ Feito em equipe de 5 pessoas; atuei no desenvolvimento e na documentação.
 
 `Java` `UML`
 
+</td>
+</tr>
+</table>
+
 ### Outros projetos
 
 | Projeto | O que faz | Tecnologias |
@@ -156,8 +167,6 @@ Feito em equipe de 5 pessoas; atuei no desenvolvimento e na documentação.
 | [exercicios-python](https://github.com/santisantos13/exercicios-python) | Prática de Python organizada por tema, incluindo CRUD com SQLite3 | `Python · SQLite` |
 
 ---
-
-`SOBRE MIM`
 
 ## Sobre mim
 
@@ -171,41 +180,44 @@ Não consigo ficar parado: estou sempre estudando algo novo, aplicando no que co
 
 ---
 
-`TRAJETÓRIA`
-
 ## Trajetória
 
-`FORMAÇÃO`
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**FORMAÇÃO**
 
 - `Em andamento · previsão 2028` — **Técnico em Análise e Desenvolvimento de Sistemas** · Proz Educação
 - `2016 – 2018` — **Técnico em Informática** · Cedaspy, Contagem
 - `Concluído em 2021` — **Ensino Médio**
 
-`EXPERIÊNCIA`
+</td>
+<td width="50%" valign="top">
+
+**EXPERIÊNCIA**
 
 - `jul/2025 – atual` — **Motorista de aplicativo** · Uber e 99 · autônomo. Atendimento ao público e controle de ganhos, gastos e quilometragem, que deu origem ao projeto de automação em Python.
 - `jun/2024 – jun/2025` — **Operador de Empilhadeira** · Grupo Arcor. Movimentação de cargas com atenção aos procedimentos de segurança.
 - `mar/2023 – jun/2024` — **Auxiliar de Logística** · Grupo Arcor. Apoio às rotinas logísticas, com organização e cumprimento de processos e prazos.
 
-> 🟢 Buscando estágio em desenvolvimento web ou de software, em Contagem, Betim, Belo Horizonte ou remoto.
+</td>
+</tr>
+</table>
 
 ---
-
-`TECNOLOGIAS`
 
 ## Tecnologias
 
 **Nos projetos**
 
-`JavaScript` `HTML` `CSS` `Python` `Java` `PostgreSQL` `Supabase` `SQLite` `Git` `GitHub`
+![JavaScript](https://img.shields.io/badge/JavaScript-1E2233?style=flat-square&logo=javascript&logoColor=9AA6FF) ![HTML](https://img.shields.io/badge/HTML-1E2233?style=flat-square&logo=html5&logoColor=9AA6FF) ![CSS](https://img.shields.io/badge/CSS-1E2233?style=flat-square&logo=css3&logoColor=9AA6FF) ![Python](https://img.shields.io/badge/Python-1E2233?style=flat-square&logo=python&logoColor=9AA6FF) ![Java](https://img.shields.io/badge/Java-1E2233?style=flat-square&logo=openjdk&logoColor=9AA6FF) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1E2233?style=flat-square&logo=postgresql&logoColor=9AA6FF) ![Supabase](https://img.shields.io/badge/Supabase-1E2233?style=flat-square&logo=supabase&logoColor=9AA6FF) ![SQLite](https://img.shields.io/badge/SQLite-1E2233?style=flat-square&logo=sqlite&logoColor=9AA6FF) ![Git](https://img.shields.io/badge/Git-1E2233?style=flat-square&logo=git&logoColor=9AA6FF) ![GitHub](https://img.shields.io/badge/GitHub-1E2233?style=flat-square&logo=github&logoColor=9AA6FF)
 
 **Em estudo**
 
-`Node.js` `Express`
+![Node.js](https://img.shields.io/badge/Node.js-1E2233?style=flat-square&logo=nodedotjs&logoColor=9AA6FF) ![Express](https://img.shields.io/badge/Express-1E2233?style=flat-square&logo=express&logoColor=9AA6FF)
 
 ---
-
-`CONTATO`
 
 ## Vamos conversar sobre uma oportunidade de estágio?
 
