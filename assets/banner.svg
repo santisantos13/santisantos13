@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Santhiago Figueiredo, desenvolvedor em formação, disponível para estágio">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12141C"/>
+      <stop offset="1" stop-color="#1B1F33"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#9AA6FF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#9AA6FF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="20" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="19.5" fill="none" stroke="#2A2F45"/>
+
+  <!-- Texto principal -->
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect x="64" y="52" width="318" height="32" rx="16" fill="#1E2A26" stroke="#2F5D49"/>
+    <circle cx="86" cy="68" r="6" fill="#4ADE80"/>
+    <text x="102" y="73" font-size="13" font-weight="600" letter-spacing="1.2" fill="#86EFAC">DISPONÍVEL PARA ESTÁGIO</text>
+
+    <text x="64" y="144" font-size="56" font-weight="700" fill="#F2F4FF">Santhiago Figueiredo</text>
+    <text x="64" y="188" font-size="24" fill="#9AA6FF">Desenvolvedor em formação</text>
+    <text x="64" y="226" font-size="17" fill="#A9AEC4">Aplicações web que resolvem problemas reais.</text>
+    <text x="64" y="262" font-size="14" fill="#7C829C" letter-spacing="0.6">HTML · CSS · JavaScript · Supabase · PostgreSQL · Python</text>
+  </g>
+
+  <!-- Cartão de perfil -->
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect x="800" y="52" width="336" height="216" rx="16" fill="#171A27" stroke="#2A2F45"/>
+    <circle cx="840" cy="96" r="22" fill="#9AA6FF"/>
+    <text x="840" y="104" font-size="22" font-weight="700" text-anchor="middle" fill="#12141C">S</text>
+    <text x="876" y="92" font-size="16" font-weight="600" fill="#F2F4FF">Santhiago</text>
+    <text x="876" y="112" font-size="12.5" fill="#7C829C">Contagem, MG</text>
+    <line x1="824" y1="136" x2="1112" y2="136" stroke="#2A2F45"/>
+
+    <text x="824" y="164" font-size="11" letter-spacing="1.2" fill="#7C829C">BUSCANDO</text>
+    <text x="824" y="184" font-size="14" fill="#DDE0F2">Estágio em desenvolvimento</text>
+    <text x="824" y="202" font-size="14" fill="#DDE0F2">web ou de software</text>
+
+    <text x="824" y="230" font-size="11" letter-spacing="1.2" fill="#7C829C">FORMAÇÃO</text>
+    <text x="824" y="250" font-size="14" fill="#DDE0F2">ADS · Proz Educação · 2028</text>
+  </g>
+</svg>
