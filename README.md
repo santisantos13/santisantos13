@@ -3,8 +3,8 @@
 <img src="assets/banner.svg" alt="Santhiago Figueiredo, desenvolvedor em formação, disponível para estágio" width="100%" />
 
 <a href="https://santisantos13.github.io/portfolio/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-9AA6FF?style=for-the-badge&logoColor=12141C&labelColor=12141C" alt="Portfólio" /></a>
-<a href="https://www.linkedin.com/in/santsantos/"><img src="https://img.shields.io/badge/LinkedIn-9AA6FF?style=for-the-badge&logo=linkedin&logoColor=12141C&labelColor=12141C" alt="LinkedIn" /></a>
-<a href="mailto:santiagosantos2021@gmail.com"><img src="https://img.shields.io/badge/E--mail-9AA6FF?style=for-the-badge&logo=gmail&logoColor=12141C&labelColor=12141C" alt="E-mail" /></a>
+<a href="https://www.linkedin.com/in/santsantos/"><img src="https://img.shields.io/badge/LinkedIn-9AA6FF?style=for-the-badge&logo=linkedin&logoColor=9AA6FF&labelColor=12141C" alt="LinkedIn" /></a>
+<a href="mailto:santiagosantos2021@gmail.com"><img src="https://img.shields.io/badge/E--mail-9AA6FF?style=for-the-badge&logo=gmail&logoColor=9AA6FF&labelColor=12141C" alt="E-mail" /></a>
 <a href="https://santisantos13.github.io/portfolio/historia.html"><img src="https://img.shields.io/badge/Minha%20hist%C3%B3ria-9AA6FF?style=for-the-badge&labelColor=12141C" alt="Minha história" /></a>
 
 </div>
